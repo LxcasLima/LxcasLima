@@ -12,7 +12,7 @@
 
 <div align="center">
 
-### 💜 Sobre mim
+### 🎶 Sobre mim
 
 Eae, eu sou o Lucas! Analista de dados focado em **Business Intelligence (BI)**, modelagem dimensional e dashboards para operações e gestão.
 Transformo dados de SLA, prazos e qualidade em decisões claras, independente da ferramenta.
